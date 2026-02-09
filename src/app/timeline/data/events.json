@@ -1,0 +1,1127 @@
+{
+  "title": "A Detailed History of Everything",
+  "categories": ["Cosmos", "Earth", "Life", "History", "Technology"],
+  "events": [
+    {
+      "id": "1",
+      "title": "Big Bang",
+      "description": "The Big Bang marks the beginning of the universe, when space and time expanded from an extremely hot, dense state approximately 13.8 billion years ago. All matter, energy, galaxies, stars, and planets ultimately formed from this event.",
+      "date": "-13796997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?w=400&q=80",
+      "category": "Cosmos",
+      "significance": 0,
+      "sources": [
+        "Planck 2018 Results",
+        "https://www.repository.cam.ac.uk/bitstreams/20547fd8-442e-488d-b0aa-a3b1f24b930b/download"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "First Atoms Form (Recombination Era)",
+      "description": "About 380,000 years after the Big Bang, the universe cooled enough for protons and electrons to combine into hydrogen atoms, allowing light to travel freely. This produced the cosmic microwave background radiation.",
+      "date": "-13796617974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=400&q=80",
+      "category": "Cosmos",
+      "significance": 1,
+      "sources": [
+        "NASA Cosmology",
+        "https://map.gsfc.nasa.gov/universe/bb_tests_cmb.html"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "First Stars Form",
+      "description": "The first generation of stars formed roughly 100–200 million years after the Big Bang, creating heavier elements needed for planets and life.",
+      "date": "-13796797974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78?w=400&q=80",
+      "category": "Cosmos",
+      "significance": 2,
+      "sources": [
+        "ESA Early Universe Research"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "First Galaxies Form",
+      "description": "The earliest galaxies formed several hundred million years after the Big Bang as gravity pulled matter into large-scale structures.",
+      "date": "-13795997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=400&q=80",
+      "category": "Cosmos",
+      "significance": 3,
+      "sources": [
+        "JWST Early Galaxy Observations"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Milky Way Galaxy Forms",
+      "description": "Our home galaxy, the Milky Way, began forming over 13 billion years ago through mergers of smaller proto-galaxies.",
+      "date": "-13000000000-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1473929735477-6d8c6cfd4b1a?w=400&q=80",
+      "category": "Cosmos",
+      "significance": 4,
+      "sources": [
+        "NASA Milky Way Research"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Sun Forms",
+      "description": "Our Sun formed from a collapsing cloud of gas and dust about 4.6 billion years ago, beginning the formation of the solar system.",
+      "date": "-4597997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=400&q=80",
+      "category": "Cosmos",
+      "significance": 5,
+      "sources": [
+        "NASA Solar System Formation"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Earth Forms",
+      "description": "Earth formed about 4.54 billion years ago from material left over after the Sun formed.",
+      "date": "-4539997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=400&q=80",
+      "category": "Earth",
+      "significance": 5,
+      "sources": [
+        "USGS Age of Earth Research"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "First Life on Earth",
+      "description": "The earliest evidence of life dates to about 3.5–4.0 billion years ago, likely simple single-celled organisms in the oceans.",
+      "date": "-3699997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1581091870622-1e7c6b5b2b8c?w=400&q=80",
+      "category": "Life",
+      "significance": 6,
+      "sources": [
+        "Nature: Early Life Evidence"
+      ]
+    },
+    {
+      "id": "9",
+      "title": "First Animals",
+      "description": "Complex multicellular animals emerged roughly 600 million years ago during the late Precambrian and Cambrian periods.",
+      "date": "-599997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&q=80",
+      "category": "Life",
+      "significance": 7,
+      "sources": [
+        "Smithsonian Evolution Research"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Pangaea Forms",
+      "description": "The supercontinent Pangaea formed about 335 million years ago, combining most of Earth's land into a single landmass.",
+      "date": "-334997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1589519160732-576f165b9aad?w=400&q=80",
+      "category": "Earth",
+      "significance": 10,
+      "sources": [
+        "USGS Plate Tectonics Research"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "First Apes",
+      "description": "The earliest apes evolved around 20–25 million years ago in Africa and Eurasia.",
+      "date": "-22997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1540573133985-87b6da6d54a9?w=400&q=80",
+      "category": "Life",
+      "significance": 12,
+      "sources": [
+        "Smithsonian Human Origins Program"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "First Homo sapiens",
+      "description": "Modern humans evolved in Africa roughly 300,000 years ago.",
+      "date": "-297974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1520697222868-0d74a8e6d3d2?w=400&q=80",
+      "category": "Life",
+      "significance": 13,
+      "sources": [
+        "Nature Human Evolution Research"
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Estimated Birth of Jesus Christ",
+      "description": "Jesus of Nazareth, central figure of Christianity, is generally believed by historians to have been born between 6 BCE and 4 BCE.",
+      "date": "-0004-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1504052434569-70ad5836ab65?w=400&q=80",
+      "category": "History",
+      "significance": 5,
+      "sources": [
+        "Britannica: Historical Jesus"
+      ]
+    },
+
+    {
+      "id": "14",
+      "title": "Moon Landing",
+      "description": "Apollo 11 was the spaceflight that first landed humans on the Moon on July 20, 1969.",
+      "date": "1969-07-20T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?w=400&q=80",
+      "category": "Cosmos",
+      "significance": 8,
+      "sources": [
+        "NASA Apollo 11 Mission Report",
+        "https://www.nasa.gov/mission_pages/apollo/apollo11.html"
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Fall of the Berlin Wall",
+      "description": "The fall of the Berlin Wall on November 9, 1989 marked the decline of Soviet influence in Eastern Europe.",
+      "date": "1989-11-09T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1550859492-d5da9d8e45f3?w=400&q=80",
+      "category": "History",
+      "significance": 15,
+      "sources": [
+        "History Channel",
+        "https://www.history.com/topics/cold-war/berlin-wall"
+      ]
+    },
+    {
+      "id": "16",
+      "title": "World Wide Web Made Public",
+      "description": "Tim Berners-Lee made the World Wide Web publicly available in 1991.",
+      "date": "1991-08-06T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1547954575-855750c57bd3?w=400&q=80",
+      "category": "Technology",
+      "significance": 10,
+      "sources": [
+        "CERN Archive"
+      ]
+    },
+    {
+      "id": "17",
+      "title": "Facebook Founded",
+      "description": "Facebook was launched in 2004 and became one of the largest social networks in history.",
+      "date": "2004-02-04T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=400&q=80",
+      "category": "Technology",
+      "significance": 20,
+      "sources": [
+        "Facebook Newsroom"
+      ]
+    },
+    {
+      "id": "18",
+      "title": "YouTube Launched",
+      "description": "YouTube launched in 2005 and transformed video sharing and online media.",
+      "date": "2005-04-23T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=400&q=80",
+      "category": "Technology",
+      "significance": 18,
+      "sources": [
+        "YouTube Blog"
+      ]
+    },
+    {
+      "id": "19",
+      "title": "Netflix Streaming Launch",
+      "description": "Netflix launched streaming in 2007, changing how people consume television and movies.",
+      "date": "2007-01-15T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=400&q=80",
+      "category": "Technology",
+      "significance": 17,
+      "sources": [
+        "Netflix History"
+      ]
+    },
+    {
+      "id": "20",
+      "title": "First iPhone Released",
+      "description": "The iPhone launched in 2007 and helped redefine modern smartphones and mobile computing.",
+      "date": "2007-06-29T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=400&q=80",
+      "category": "Technology",
+      "significance": 15,
+      "sources": [
+        "Apple Newsroom"
+      ]
+    },
+    {
+      "id": "21",
+      "title": "SpaceX Falcon Heavy First Launch",
+      "description": "Falcon Heavy launched successfully in 2018, demonstrating heavy-lift reusable rocket capability.",
+      "date": "2018-02-06T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?w=400&q=80",
+      "category": "Cosmos",
+      "significance": 16,
+      "sources": [
+        "SpaceX"
+      ]
+    },
+    {
+      "id": "22",
+      "title": "COVID-19 Pandemic Declared",
+      "description": "WHO declared COVID-19 a global pandemic in March 2020, reshaping global society and economies.",
+      "date": "2020-03-11T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1584483766114-2cea6facdf57?w=400&q=80",
+      "category": "Life",
+      "significance": 10,
+      "sources": [
+        "WHO"
+      ]
+    },
+    {
+      "id": "23",
+      "title": "ChatGPT Public Release",
+      "description": "ChatGPT was released publicly in 2022, accelerating adoption of generative AI tools.",
+      "date": "2022-11-30T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&q=80",
+      "category": "Technology",
+      "significance": 12,
+      "sources": [
+        "OpenAI Blog"
+      ]
+    },
+    {
+      "id": "25",
+      "title": "Earth's Moon Forms",
+      "description": "The Moon likely formed soon after Earth in a giant-impact event, shaping Earth's tides and stabilizing its axial tilt.",
+      "date": "-4509997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?w=400&q=80",
+      "category": "Earth",
+      "significance": 6,
+      "sources": [
+        "NASA: Moon Formation"
+      ]
+    },
+    {
+      "id": "26",
+      "title": "Earth's Oceans Form",
+      "description": "Liquid water oceans formed on early Earth as the planet cooled, creating stable environments that likely supported the origin of life.",
+      "date": "-4399997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=400&q=80",
+      "category": "Earth",
+      "significance": 7,
+      "sources": [
+        "USGS: Early Earth and Oceans"
+      ]
+    },
+    {
+      "id": "27",
+      "title": "Late Heavy Bombardment (Approx.)",
+      "description": "A period of frequent large impacts in the inner Solar System that likely reshaped early planetary surfaces and may have influenced the emergence of life.",
+      "date": "-4099997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1517971071642-34a2d3ecc9cd?w=400&q=80",
+      "category": "Earth",
+      "significance": 9,
+      "sources": [
+        "Lunar Cratering Record (overview)"
+      ]
+    },
+    {
+      "id": "28",
+      "title": "Photosynthesis Evolves (Approx.)",
+      "description": "Photosynthetic microbes began converting sunlight into chemical energy, eventually enabling oxygenic photosynthesis and transforming Earth's atmosphere.",
+      "date": "-3299997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=400&q=80",
+      "category": "Life",
+      "significance": 6,
+      "sources": [
+        "Geobiology: Origins of Photosynthesis"
+      ]
+    },
+    {
+      "id": "29",
+      "title": "Great Oxidation Event",
+      "description": "Atmospheric oxygen rose dramatically due to oxygenic photosynthesis, enabling new metabolisms and profoundly changing Earth's chemistry.",
+      "date": "-2399997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=400&q=80",
+      "category": "Life",
+      "significance": 6,
+      "sources": [
+        "Geological record of atmospheric oxygenation"
+      ]
+    },
+    {
+      "id": "30",
+      "title": "First Eukaryotic Cells (Approx.)",
+      "description": "Cells with nuclei and complex internal structures emerged, likely via endosymbiosis, enabling much greater biological complexity.",
+      "date": "-1799997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1581091870622-1e7c6b5b2b8c?w=400&q=80",
+      "category": "Life",
+      "significance": 7,
+      "sources": [
+        "Evolutionary biology: Endosymbiosis"
+      ]
+    },
+    {
+      "id": "31",
+      "title": "First Multicellular Life (Approx.)",
+      "description": "Multicellular organisms evolved, allowing specialization of cells and the development of large, complex bodies.",
+      "date": "-1199997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&q=80",
+      "category": "Life",
+      "significance": 8,
+      "sources": [
+        "Paleontology: Multicellularity"
+      ]
+    },
+    {
+      "id": "32",
+      "title": "Snowball Earth Episodes (Approx.)",
+      "description": "Multiple global-scale glaciations may have covered much of Earth's surface in ice, influencing evolution and biogeochemical cycles.",
+      "date": "-719997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1482192505345-5655af888cc4?w=400&q=80",
+      "category": "Earth",
+      "significance": 12,
+      "sources": [
+        "Earth history: Cryogenian glaciations"
+      ]
+    },
+    {
+      "id": "33",
+      "title": "Cambrian Explosion (Approx.)",
+      "description": "A rapid diversification of animal life in the oceans, with many major body plans appearing in the fossil record.",
+      "date": "-540997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&q=80",
+      "category": "Life",
+      "significance": 8,
+      "sources": [
+        "Paleontology: Cambrian diversification"
+      ]
+    },
+    {
+      "id": "34",
+      "title": "First Land Plants (Approx.)",
+      "description": "Plants colonized land, reshaping Earth's surface environments and eventually enabling complex terrestrial ecosystems.",
+      "date": "-469997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&q=80",
+      "category": "Life",
+      "significance": 9,
+      "sources": [
+        "Botany & paleobotany: colonization of land"
+      ]
+    },
+    {
+      "id": "35",
+      "title": "First Insects (Approx.)",
+      "description": "Insects emerged and later became the most diverse animal group on Earth, crucial to many ecosystems.",
+      "date": "-399997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526318472351-c75fcf070305?w=400&q=80",
+      "category": "Life",
+      "significance": 14,
+      "sources": [
+        "Evolution of insects (overview)"
+      ]
+    },
+    {
+      "id": "36",
+      "title": "First Reptiles (Approx.)",
+      "description": "Early reptiles evolved the amniotic egg, enabling reproduction away from water and expanding life on land.",
+      "date": "-309997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78?w=400&q=80",
+      "category": "Life",
+      "significance": 12,
+      "sources": [
+        "Vertebrate evolution (overview)"
+      ]
+    },
+    {
+      "id": "37",
+      "title": "First Dinosaurs (Approx.)",
+      "description": "Dinosaurs evolved and diversified, dominating many terrestrial ecosystems for over 160 million years.",
+      "date": "-229997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1558980664-10ebf4e1a9a5?w=400&q=80",
+      "category": "Life",
+      "significance": 10,
+      "sources": [
+        "Natural history: dinosaur origins"
+      ]
+    },
+    {
+      "id": "38",
+      "title": "First Mammals (Approx.)",
+      "description": "Early mammals evolved alongside dinosaurs, later radiating into many forms after the end-Cretaceous extinction.",
+      "date": "-199997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1540573133985-87b6da6d54a9?w=400&q=80",
+      "category": "Life",
+      "significance": 11,
+      "sources": [
+        "Mammal evolution (overview)"
+      ]
+    },
+    {
+      "id": "39",
+      "title": "First Birds (Approx.)",
+      "description": "Birds evolved from theropod dinosaurs, developing powered flight and later diversifying into a wide range of ecological niches.",
+      "date": "-149997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1452570053594-1b985d6ea890?w=400&q=80",
+      "category": "Life",
+      "significance": 13,
+      "sources": [
+        "Evolutionary biology: birds from dinosaurs"
+      ]
+    },
+    {
+      "id": "40",
+      "title": "Flowering Plants (Angiosperms) Diversify (Approx.)",
+      "description": "Flowering plants spread widely, transforming terrestrial ecosystems and co-evolving with insects and other pollinators.",
+      "date": "-129997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=400&q=80",
+      "category": "Life",
+      "significance": 14,
+      "sources": [
+        "Plant evolution: angiosperm radiation"
+      ]
+    },
+    {
+      "id": "41",
+      "title": "K–Pg Mass Extinction",
+      "description": "A massive extinction event (associated with an asteroid impact) ended the age of non-avian dinosaurs and reshaped life on Earth.",
+      "date": "-65997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1517971071642-34a2d3ecc9cd?w=400&q=80",
+      "category": "Life",
+      "significance": 9,
+      "sources": [
+        "Geology & paleontology: Chicxulub impact hypothesis"
+      ]
+    },
+    {
+      "id": "42",
+      "title": "First Primates (Approx.)",
+      "description": "Early primates evolved, eventually giving rise to lemurs, monkeys, apes, and humans.",
+      "date": "-55997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1540573133985-87b6da6d54a9?w=400&q=80",
+      "category": "Life",
+      "significance": 16,
+      "sources": [
+        "Primate evolution (overview)"
+      ]
+    },
+    {
+      "id": "43",
+      "title": "First Hominins (Approx.)",
+      "description": "Early human relatives diverged from other apes, beginning the lineage that would eventually produce Homo sapiens.",
+      "date": "-6997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1520697222868-0d74a8e6d3d2?w=400&q=80",
+      "category": "Life",
+      "significance": 14,
+      "sources": [
+        "Smithsonian Human Origins Program"
+      ]
+    },
+    {
+      "id": "44",
+      "title": "Genus Homo Emerges (Approx.)",
+      "description": "The genus Homo appears in the fossil record, associated with increasingly sophisticated tool use and expanding range.",
+      "date": "-2797974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1520697222868-0d74a8e6d3d2?w=400&q=80",
+      "category": "Life",
+      "significance": 14,
+      "sources": [
+        "Human evolution (overview)"
+      ]
+    },
+    {
+      "id": "45",
+      "title": "Controlled Use of Fire (Approx.)",
+      "description": "Early humans used and controlled fire, enabling cooking, warmth, protection, and new social and technological possibilities.",
+      "date": "-997974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=400&q=80",
+      "category": "History",
+      "significance": 16,
+      "sources": [
+        "Archaeology: early fire evidence (overview)"
+      ]
+    },
+    {
+      "id": "46",
+      "title": "Neanderthals and Denisovans (Approx.)",
+      "description": "Other human lineages such as Neanderthals and Denisovans lived across Eurasia and interbred with modern humans.",
+      "date": "-397974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1520697222868-0d74a8e6d3d2?w=400&q=80",
+      "category": "Life",
+      "significance": 24,
+      "sources": [
+        "Paleogenomics (overview)"
+      ]
+    },
+    {
+      "id": "47",
+      "title": "Humans Migrate Out of Africa (Approx.)",
+      "description": "Homo sapiens expanded from Africa into Eurasia, eventually spreading across most of the planet.",
+      "date": "-57974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=400&q=80",
+      "category": "History",
+      "significance": 15,
+      "sources": [
+        "Human migration (overview)"
+      ]
+    },
+    {
+      "id": "48",
+      "title": "First Art and Symbolic Culture (Approx.)",
+      "description": "Humans created art, ornaments, and symbolic artifacts, reflecting complex language, culture, and shared meaning.",
+      "date": "-37974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1542144612-1c3f7f01c2e4?w=400&q=80",
+      "category": "History",
+      "significance": 20,
+      "sources": [
+        "Archaeology of symbolic behavior (overview)"
+      ]
+    },
+    {
+      "id": "49",
+      "title": "Agriculture Begins (Neolithic Revolution)",
+      "description": "Farming and animal domestication spread, supporting larger populations, permanent settlements, and eventually complex states.",
+      "date": "-9974-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=400&q=80",
+      "category": "History",
+      "significance": 12,
+      "sources": [
+        "History & archaeology: origins of agriculture"
+      ]
+    },
+    {
+      "id": "50",
+      "title": "First Cities (Approx.)",
+      "description": "Large permanent settlements grew into early cities, enabling new forms of governance, trade, and cultural development.",
+      "date": "-7999-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526481280695-3c687fd643ed?w=400&q=80",
+      "category": "History",
+      "significance": 18,
+      "sources": [
+        "Early urbanism (overview)"
+      ]
+    },
+    {
+      "id": "51",
+      "title": "Writing Develops (Approx.)",
+      "description": "Writing systems emerged, enabling durable record-keeping, administration, literature, and the accumulation of complex knowledge across generations.",
+      "date": "-3199-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1455885666463-482b3bffcf97?w=400&q=80",
+      "category": "History",
+      "significance": 13,
+      "sources": [
+        "History of writing (overview)"
+      ]
+    },
+    {
+      "id": "52",
+      "title": "The Wheel (Approx.)",
+      "description": "The invention of the wheel enabled major advances in transport and manufacturing technologies.",
+      "date": "-3499-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400&q=80",
+      "category": "Technology",
+      "significance": 18,
+      "sources": [
+        "History of technology: the wheel"
+      ]
+    },
+    {
+      "id": "53",
+      "title": "Bronze Age (Approx.)",
+      "description": "Widespread use of bronze tools and weapons transformed societies through improved agriculture, warfare, and long-distance trade.",
+      "date": "-3299-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1544986581-efac024faf62?w=400&q=80",
+      "category": "History",
+      "significance": 26,
+      "sources": [
+        "Bronze Age (overview)"
+      ]
+    },
+    {
+      "id": "54",
+      "title": "Iron Age (Approx.)",
+      "description": "Iron smelting and widespread iron tools expanded agricultural productivity and reshaped power structures across regions.",
+      "date": "-1199-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1544986581-efac024faf62?w=400&q=80",
+      "category": "History",
+      "significance": 26,
+      "sources": [
+        "Iron Age (overview)"
+      ]
+    },
+    {
+      "id": "55",
+      "title": "Greek Democracy (Athens, Approx.)",
+      "description": "Early democratic governance developed in Athens, influencing later political thought and institutional design.",
+      "date": "-0507-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526156223047-61f7d2f8f7d8?w=400&q=80",
+      "category": "History",
+      "significance": 24,
+      "sources": [
+        "Classical history (overview)"
+      ]
+    },
+    {
+      "id": "56",
+      "title": "Buddhism Emerges (Approx.)",
+      "description": "The teachings associated with Siddhartha Gautama spread across Asia, shaping philosophy, ethics, and culture for millennia.",
+      "date": "-0482-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1496128858413-b36217c2ce36?w=400&q=80",
+      "category": "History",
+      "significance": 20,
+      "sources": [
+        "History of Buddhism (overview)"
+      ]
+    },
+    {
+      "id": "57",
+      "title": "Roman Republic Founded (Traditional Date)",
+      "description": "The Roman Republic began, developing institutions and legal traditions that influenced many later states.",
+      "date": "-0508-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526481280695-3c687fd643ed?w=400&q=80",
+      "category": "History",
+      "significance": 24,
+      "sources": [
+        "Roman history (overview)"
+      ]
+    },
+    {
+      "id": "58",
+      "title": "Julius Caesar Assassinated",
+      "description": "The assassination of Julius Caesar accelerated the transformation of Rome from republic to empire.",
+      "date": "-0043-03-15T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526156223047-61f7d2f8f7d8?w=400&q=80",
+      "category": "History",
+      "significance": 32,
+      "sources": [
+        "Ancient history (overview)"
+      ]
+    },
+    {
+      "id": "59",
+      "title": "Fall of the Western Roman Empire (476)",
+      "description": "A conventional marker for the end of the Western Roman Empire, associated with major political and economic transformations in Europe.",
+      "date": "0476-09-04T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526481280695-3c687fd643ed?w=400&q=80",
+      "category": "History",
+      "significance": 22,
+      "sources": [
+        "European history (overview)"
+      ]
+    },
+    {
+      "id": "60",
+      "title": "Islam Emerges (7th Century)",
+      "description": "Islam emerged in the Arabian Peninsula and rapidly spread, profoundly shaping global history, culture, and science.",
+      "date": "0610-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?w=400&q=80",
+      "category": "History",
+      "significance": 18,
+      "sources": [
+        "History of Islam (overview)"
+      ]
+    },
+    {
+      "id": "61",
+      "title": "Magna Carta Signed",
+      "description": "A foundational charter limiting royal power and influencing later constitutional and legal developments.",
+      "date": "1215-06-15T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1455885666463-482b3bffcf97?w=400&q=80",
+      "category": "History",
+      "significance": 28,
+      "sources": [
+        "British constitutional history (overview)"
+      ]
+    },
+    {
+      "id": "62",
+      "title": "Black Death in Europe (Approx.)",
+      "description": "A devastating pandemic that reshaped demographics, economies, and social structures across Eurasia.",
+      "date": "1347-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1584516150909-c43483ee7932?w=400&q=80",
+      "category": "Life",
+      "significance": 22,
+      "sources": [
+        "History of pandemics (overview)"
+      ]
+    },
+    {
+      "id": "63",
+      "title": "Printing Press Popularized in Europe",
+      "description": "Movable-type printing accelerated the spread of knowledge, literacy, and scientific and political change.",
+      "date": "1440-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1455885666463-482b3bffcf97?w=400&q=80",
+      "category": "Technology",
+      "significance": 15,
+      "sources": [
+        "History of printing (overview)"
+      ]
+    },
+    {
+      "id": "64",
+      "title": "Columbus Reaches the Americas (1492)",
+      "description": "A pivotal event in sustained contact between the Americas and Europe, triggering vast demographic, ecological, and political change.",
+      "date": "1492-10-12T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=400&q=80",
+      "category": "History",
+      "significance": 18,
+      "sources": [
+        "Global history (overview)"
+      ]
+    },
+    {
+      "id": "65",
+      "title": "Scientific Revolution (Approx.)",
+      "description": "A shift toward systematic observation, experimentation, and mathematical description of nature, laying foundations for modern science.",
+      "date": "1600-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=400&q=80",
+      "category": "Technology",
+      "significance": 15,
+      "sources": [
+        "History of science (overview)"
+      ]
+    },
+    {
+      "id": "66",
+      "title": "Newton Publishes Principia (1687)",
+      "description": "Isaac Newton's work formalized classical mechanics and universal gravitation, shaping physics for centuries.",
+      "date": "1687-07-05T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=400&q=80",
+      "category": "Technology",
+      "significance": 20,
+      "sources": [
+        "History of physics (overview)"
+      ]
+    },
+    {
+      "id": "67",
+      "title": "American Declaration of Independence (1776)",
+      "description": "A landmark in political history, influencing later independence movements and constitutional systems.",
+      "date": "1776-07-04T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526481280695-3c687fd643ed?w=400&q=80",
+      "category": "History",
+      "significance": 28,
+      "sources": [
+        "US history (overview)"
+      ]
+    },
+    {
+      "id": "68",
+      "title": "French Revolution Begins (1789)",
+      "description": "A major political and social upheaval with long-term impacts on governance, rights, and modern political ideologies.",
+      "date": "1789-07-14T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1550859492-d5da9d8e45f3?w=400&q=80",
+      "category": "History",
+      "significance": 26,
+      "sources": [
+        "European history (overview)"
+      ]
+    },
+    {
+      "id": "69",
+      "title": "Industrial Revolution Accelerates (Approx.)",
+      "description": "Mechanization and fossil-fuel-powered industry transformed productivity, urbanization, and global economic structures.",
+      "date": "1760-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&q=80",
+      "category": "Technology",
+      "significance": 12,
+      "sources": [
+        "Economic history (overview)"
+      ]
+    },
+    {
+      "id": "70",
+      "title": "Darwin Publishes On the Origin of Species (1859)",
+      "description": "Charles Darwin articulated evolution by natural selection, transforming biology and influencing many fields.",
+      "date": "1859-11-24T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=400&q=80",
+      "category": "Life",
+      "significance": 16,
+      "sources": [
+        "History of biology (overview)"
+      ]
+    },
+    {
+      "id": "71",
+      "title": "World War I Begins",
+      "description": "A global conflict that reshaped borders, empires, and international politics in the 20th century.",
+      "date": "1914-07-28T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=400&q=80",
+      "category": "History",
+      "significance": 16,
+      "sources": [
+        "20th-century history (overview)"
+      ]
+    },
+    {
+      "id": "72",
+      "title": "World War II Begins",
+      "description": "The largest global conflict in history, accelerating technological change and transforming geopolitics.",
+      "date": "1939-09-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=400&q=80",
+      "category": "History",
+      "significance": 14,
+      "sources": [
+        "20th-century history (overview)"
+      ]
+    },
+    {
+      "id": "73",
+      "title": "United Nations Founded",
+      "description": "Established to promote international cooperation and prevent future large-scale conflicts.",
+      "date": "1945-10-24T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526481280695-3c687fd643ed?w=400&q=80",
+      "category": "History",
+      "significance": 22,
+      "sources": [
+        "UN history (overview)"
+      ]
+    },
+    {
+      "id": "74",
+      "title": "Transistor Invented (1947)",
+      "description": "The transistor enabled modern electronics and computing, replacing vacuum tubes and making devices smaller and more reliable.",
+      "date": "1947-12-16T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&q=80",
+      "category": "Technology",
+      "significance": 12,
+      "sources": [
+        "History of computing (overview)"
+      ]
+    },
+    {
+      "id": "75",
+      "title": "DNA Double Helix Described (1953)",
+      "description": "The structure of DNA was described, helping launch modern molecular biology and genetics.",
+      "date": "1953-04-25T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=400&q=80",
+      "category": "Life",
+      "significance": 16,
+      "sources": [
+        "Molecular biology history (overview)"
+      ]
+    },
+    {
+      "id": "76",
+      "title": "First Human in Space",
+      "description": "Yuri Gagarin became the first human to travel into space, marking a major milestone in space exploration.",
+      "date": "1961-04-12T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1517971071642-34a2d3ecc9cd?w=400&q=80",
+      "category": "Cosmos",
+      "significance": 16,
+      "sources": [
+        "Space history (overview)"
+      ]
+    },
+    {
+      "id": "77",
+      "title": "Microprocessor Invented (1971)",
+      "description": "Integrating a CPU on a single chip made computers smaller, cheaper, and ubiquitous.",
+      "date": "1971-11-15T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&q=80",
+      "category": "Technology",
+      "significance": 14,
+      "sources": [
+        "Computing history (overview)"
+      ]
+    },
+    {
+      "id": "78",
+      "title": "Personal Computers Go Mainstream (Approx.)",
+      "description": "Affordable personal computers spread to homes and offices, changing work, communication, and culture.",
+      "date": "1981-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&q=80",
+      "category": "Technology",
+      "significance": 18,
+      "sources": [
+        "History of personal computing (overview)"
+      ]
+    },
+    {
+      "id": "79",
+      "title": "Human Genome Project Completed (2003)",
+      "description": "A major scientific milestone: a high-quality reference sequence of the human genome, accelerating biomedical research.",
+      "date": "2003-04-14T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=400&q=80",
+      "category": "Life",
+      "significance": 22,
+      "sources": [
+        "Genomics history (overview)"
+      ]
+    },
+    {
+      "id": "80",
+      "title": "CRISPR Gene Editing Demonstrated (2012)",
+      "description": "CRISPR-Cas systems were adapted into powerful gene-editing tools, transforming biotechnology and raising major ethical questions.",
+      "date": "2012-06-28T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=400&q=80",
+      "category": "Life",
+      "significance": 24,
+      "sources": [
+        "Biotechnology history (overview)"
+      ]
+    },
+    {
+      "id": "81",
+      "title": "First Powered Flight (Wright Brothers)",
+      "description": "The first successful powered, controlled airplane flight marked the start of modern aviation.",
+      "date": "1903-12-17T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526902526611-37f98594b1f1?w=400&q=80",
+      "category": "Technology",
+      "significance": 26,
+      "sources": [
+        "Aviation history (overview)"
+      ]
+    },
+    {
+      "id": "82",
+      "title": "First Nuclear Weapons Used in War",
+      "description": "Nuclear weapons were used in 1945, changing geopolitics and raising the stakes of global conflict.",
+      "date": "1945-08-06T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=400&q=80",
+      "category": "History",
+      "significance": 16,
+      "sources": [
+        "20th-century history (overview)"
+      ]
+    },
+    {
+      "id": "83",
+      "title": "First Artificial Satellite (Sputnik 1)",
+      "description": "Sputnik 1 became the first artificial satellite, beginning the space age and accelerating the space race.",
+      "date": "1957-10-04T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1517971071642-34a2d3ecc9cd?w=400&q=80",
+      "category": "Cosmos",
+      "significance": 18,
+      "sources": [
+        "Space history (overview)"
+      ]
+    },
+    {
+      "id": "84",
+      "title": "First Email Sent (Approx.)",
+      "description": "Early networked messaging developed into email, a foundational tool for digital communication.",
+      "date": "1971-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1548092372-0d1bd40894a3?w=400&q=80",
+      "category": "Technology",
+      "significance": 30,
+      "sources": [
+        "Internet history (overview)"
+      ]
+    },
+    {
+      "id": "85",
+      "title": "ARPANET Goes Live (1969)",
+      "description": "ARPANET, a precursor to the internet, connected early research nodes and pioneered packet-switching networks.",
+      "date": "1969-10-29T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1547954575-855750c57bd3?w=400&q=80",
+      "category": "Technology",
+      "significance": 18,
+      "sources": [
+        "Internet history (overview)"
+      ]
+    },
+    {
+      "id": "86",
+      "title": "IPv4 and TCP/IP Adopted (1983)",
+      "description": "TCP/IP became the standard networking suite for the ARPANET, enabling internetworking that underpins today's internet.",
+      "date": "1983-01-01T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1547954575-855750c57bd3?w=400&q=80",
+      "category": "Technology",
+      "significance": 26,
+      "sources": [
+        "Internet protocol history (overview)"
+      ]
+    },
+    {
+      "id": "87",
+      "title": "First GPS Satellite Launched (1978)",
+      "description": "The GPS system grew into global positioning infrastructure used for navigation, logistics, and precise timing.",
+      "date": "1978-02-22T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=400&q=80",
+      "category": "Technology",
+      "significance": 34,
+      "sources": [
+        "GPS history (overview)"
+      ]
+    },
+    {
+      "id": "88",
+      "title": "International Space Station Assembly Begins (1998)",
+      "description": "The ISS became a long-running platform for international collaboration and microgravity research in low Earth orbit.",
+      "date": "1998-11-20T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1517971071642-34a2d3ecc9cd?w=400&q=80",
+      "category": "Cosmos",
+      "significance": 32,
+      "sources": [
+        "NASA: ISS history"
+      ]
+    },
+    {
+      "id": "89",
+      "title": "First Image of a Black Hole (2019)",
+      "description": "The Event Horizon Telescope collaboration produced the first image of a black hole, confirming key predictions of general relativity at extreme scales.",
+      "date": "2019-04-10T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?w=400&q=80",
+      "category": "Cosmos",
+      "significance": 38,
+      "sources": [
+        "EHT Collaboration (overview)"
+      ]
+    },
+    {
+      "id": "90",
+      "title": "James Webb Space Telescope First Images Released (2022)",
+      "description": "JWST began delivering deep, high-resolution infrared observations, expanding our view of early galaxies and exoplanet atmospheres.",
+      "date": "2022-07-12T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=400&q=80",
+      "category": "Cosmos",
+      "significance": 34,
+      "sources": [
+        "NASA: JWST mission"
+      ]
+    },
+    {
+      "id": "91",
+      "title": "First Electric Power Grid (Early Modern Grid Era, Approx.)",
+      "description": "Electrification transformed industry and daily life by enabling reliable, scalable energy distribution.",
+      "date": "1882-09-04T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1509395176047-4a66953fd231?w=400&q=80",
+      "category": "Technology",
+      "significance": 20,
+      "sources": [
+        "History of electrification (overview)"
+      ]
+    },
+    {
+      "id": "92",
+      "title": "Penicillin Discovered (1928)",
+      "description": "The discovery and later mass production of antibiotics revolutionized medicine and dramatically reduced deaths from bacterial infections.",
+      "date": "1928-09-28T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1584516150909-c43483ee7932?w=400&q=80",
+      "category": "Life",
+      "significance": 20,
+      "sources": [
+        "Medical history (overview)"
+      ]
+    },
+    {
+      "id": "93",
+      "title": "First Successful Polio Vaccine (1955)",
+      "description": "Large-scale vaccination against polio reduced paralysis and death and became a model for modern public health campaigns.",
+      "date": "1955-04-12T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1584516150909-c43483ee7932?w=400&q=80",
+      "category": "Life",
+      "significance": 34,
+      "sources": [
+        "Public health history (overview)"
+      ]
+    },
+    {
+      "id": "94",
+      "title": "Paris Agreement Adopted (2015)",
+      "description": "A major global climate agreement aiming to limit global temperature rise through national commitments and international cooperation.",
+      "date": "2015-12-12T00:00:00.000Z",
+      "imageUrl": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&q=80",
+      "category": "Earth",
+      "significance": 32,
+      "sources": [
+        "UNFCCC: Paris Agreement"
+      ]
+    }
+  ]
+}

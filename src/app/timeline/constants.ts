@@ -1,0 +1,5 @@
+export const CARD_MAX_WIDTH = 150;
+export const CARD_ESTIMATED_WIDTH = 140;
+export const CARD_ESTIMATED_HEIGHT = 70;
+export const CARD_AXIS_SPACING_BUFFER = 10;
+export const CARD_STACK_SPACING_BUFFER = 10;

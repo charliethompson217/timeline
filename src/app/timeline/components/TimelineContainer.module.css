@@ -1,0 +1,20 @@
+.timelineContainer {
+  background-color: var(--mantine-color-body);
+  color: var(--mantine-color-text);
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  touch-action: none;
+}
+
+.timelineContainer * {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+.timelineContainer:active {
+  cursor: grabbing;
+}
